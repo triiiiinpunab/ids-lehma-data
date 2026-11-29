@@ -1,0 +1,78 @@
+{
+ "parity 1": [
+  {
+   "aeg": "2026-11-24 12:06",
+   "mudel": "catboost valk parity 1",
+   "parameetrid": "{\"iterations\": 1000, \"random_state\": 0, \"verbose\": 200, \"loss_function\": \"RMSE\", \"eval_metric\": \"RMSE\", \"parim_iteratsioon\": 94}",
+   "tunnuste_arv": 11,
+   "MSE_val": 2629.03,
+   "RMSE_val": 51.27,
+   "MSE_test": 2448.32,
+   "RMSE_test": 49.48,
+   "nihe_test": 5.48,
+   "markused": "piim: cb5"
+  },
+  {
+   "aeg": "2026-11-24 12:08",
+   "mudel": "lasso valk parity 1",
+   "parameetrid": "{\"alpha\": 1, \"max_iter\": 10000}",
+   "tunnuste_arv": 32,
+   "MSE_val": 2650.04,
+   "RMSE_val": 51.48,
+   "MSE_test": 2979.83,
+   "RMSE_test": 54.59,
+   "nihe_test": 0.17,
+   "markused": "piim: lasso_teis"
+  },
+  {
+   "aeg": "2026-11-24 12:08",
+   "mudel": "catboost valk parity 1",
+   "parameetrid": "{\"iterations\": 1000, \"random_state\": 0, \"verbose\": 200, \"loss_function\": \"RMSE\", \"eval_metric\": \"RMSE\", \"parim_iteratsioon\": 173}",
+   "tunnuste_arv": 10,
+   "MSE_val": 2617.96,
+   "RMSE_val": 51.17,
+   "MSE_test": 2462.52,
+   "RMSE_test": 49.62,
+   "nihe_test": 6.0,
+   "markused": "ilma piima ennustuseta"
+  }
+ ],
+ "parity 2+": [
+  {
+   "aeg": "2026-11-24 12:07",
+   "mudel": "catboost valk parity 2+",
+   "parameetrid": "{\"iterations\": 1000, \"random_state\": 0, \"verbose\": 200, \"loss_function\": \"RMSE\", \"eval_metric\": \"RMSE\", \"parim_iteratsioon\": 365}",
+   "tunnuste_arv": 22,
+   "MSE_val": 3027.62,
+   "RMSE_val": 55.02,
+   "MSE_test": 3067.58,
+   "RMSE_test": 55.39,
+   "nihe_test": -1.12,
+   "markused": "piim: cb5"
+  },
+  {
+   "aeg": "2026-11-24 12:08",
+   "mudel": "lasso valk parity 2+",
+   "parameetrid": "{\"alpha\": 1, \"max_iter\": 10000}",
+   "tunnuste_arv": 47,
+   "MSE_val": 3288.89,
+   "RMSE_val": 57.35,
+   "MSE_test": 3145.65,
+   "RMSE_test": 56.09,
+   "nihe_test": -1.73,
+   "markused": "piim: lasso_teis"
+  },
+  {
+   "aeg": "2026-11-24 12:09",
+   "mudel": "catboost valk parity 2+",
+   "parameetrid": "{\"iterations\": 1000, \"random_state\": 0, \"verbose\": 200, \"loss_function\": \"RMSE\", \"eval_metric\": \"RMSE\", \"parim_iteratsioon\": 414}",
+   "tunnuste_arv": 21,
+   "MSE_val": 3042.25,
+   "RMSE_val": 55.16,
+   "MSE_test": 3060.69,
+   "RMSE_test": 55.32,
+   "nihe_test": 0.39,
+   "markused": "ilma piima ennustuseta"
+  }
+ ]
+}
