@@ -25,9 +25,15 @@ Train two separate CatBoostRegressor models (iterations=500, learning_rate=0.05,
 
 **piimatoodang.ipynb:** Seeing the correlations with the targets for the first 13 attributes in our original dataset. Attributes: 'lact_id', 'id', 'herd_id', 'calving_date', 'calving_year', 'parity', 'breed', 'age_at_calving_mo', 'calving_season', 'calving_month', 'has_prev_lact', 'prev_calving_interval', 'prev_dry_days'.  
 
+**andmete_kohta_jagatud_README.md: ** The README we were provided with at first, from which we got familiar with our goals and data.
+
 **tunnuste_moju_analüüs_2._pool_tunnustest.ipynb:** Seeing the correlations with the targets for the last 13 attributes in our original dataset. Attributes: 'prev_milk_305', 'prev_fat_305', 'prev_protein_305', 'prev_peak_milk', 'herd_avg_milk_305', 'herd_avg_fat_pct', 'herd_avg_protein_pct', 'herd_n_milking_cows', 'herd_avg_parity', 'herd_n_cows_total', 'spav', 'spav_reliability', 'has_ebv'.  
 
-**esmane treenimise alus, treenimise failides muudetud.ipynb:** A file that was supposed to be the basis wich we used to train models, but as we didn't split training data and validation data randomly into 80% and 20% parts, it is no longer accurate.  
+**esmane treenimise alus, treenimise failides muudetud.ipynb:** A file that was supposed to be the basis which we used to train models, but as we didn't split training data and validation data randomly into 80% and 20% parts, it is no longer accurate.  
+
+**lõppmudel_ennustab_valideerimist.ipynb: ** Code for the final model, which predicts validation data. 
+
+**Files ending in .cbm: ** Trained, hyperparameter-tuned CatBoost binary models for predicting 305-day milk, fat, and protein yields separately for first-calf heifers and multi-lactation cows. 
 
 **CatBoost ja Lasso treenimine.ipynb:** Investigating different variations for CatBoost and Lasso regression models to decide which is better for the dataset at hand.  
 
