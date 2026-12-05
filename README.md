@@ -40,3 +40,5 @@ Train two separate CatBoostRegressor models (iterations=500, learning_rate=0.05,
 **tulemused_piim_CatBoost_Lasso.json and tulemused_valk_CatBoost_Lasso.json:** Results files from 'Catboost ja Lasso treenimine.ipynb', which contain different models, which parameters they used, what were the MSE and RMSE for validation and test data. One of the files contains models that are predicting milk (piim) production and the other is for predicting protein (valk) production.  
 
 **Files with IDS2026_HW10 in the name:** Homework 10 files in different states of readiness. This is the homework with the second part of CRISP-DM.
+
+**Files ending with .parquet: ** The very first train and test sets we were provided with along with two train datasets divided into first-time lactating heifers and heifers, who've lactated before. 
