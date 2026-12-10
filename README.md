@@ -33,8 +33,6 @@ Train two separate CatBoostRegressor models (iterations=500, learning_rate=0.05,
 
 **lõppmudel_ennustab_valideerimist.ipynb:** Code for the final model, which predicts validation data. 
 
-**Files ending in .cbm:** Trained, hyperparameter-tuned CatBoost binary models for predicting 305-day milk, fat, and protein yields separately for first-calf heifers and multi-lactation cows. 
-
 **CatBoost ja Lasso treenimine.ipynb:** Investigating different variations for CatBoost and Lasso regression models to decide which is better for the dataset at hand.  
 
 **tulemused_piim_CatBoost_Lasso.json and tulemused_valk_CatBoost_Lasso.json:** Results files from 'Catboost ja Lasso treenimine.ipynb', which contain different models, which parameters they used, what were the MSE and RMSE for validation and test data. One of the files contains models that are predicting milk (piim) production and the other is for predicting protein (valk) production.  
